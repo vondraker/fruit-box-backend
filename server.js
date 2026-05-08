@@ -10,8 +10,7 @@ const io = socketIo(server, {
             process.env.CLIENT_ORIGIN || '*',
             'http://localhost:3000',
             'http://localhost:3001',
-            /\.vercel\.app$/,  // Allow all Vercel deployments
-            /\.replit\.dev$/   // Allow Replit frontend
+            /\.vercel\.app$/
         ],
         methods: ['GET', 'POST'],
         credentials: true
