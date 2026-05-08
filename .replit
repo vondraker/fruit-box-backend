@@ -1,0 +1,5 @@
+run = "npm start"
+entrypoint = "server.js"
+
+[nix]
+channel = "stable-24_05"
